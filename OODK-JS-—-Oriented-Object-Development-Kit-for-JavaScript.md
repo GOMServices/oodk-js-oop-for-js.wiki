@@ -1,6 +1,3 @@
-OODK-JS — Oriented-Object Development Kit for JavaScript
-==================================================
-
 Concept
 --------------------------------------
 
